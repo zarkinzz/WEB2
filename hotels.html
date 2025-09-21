@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels - SkyBooker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="SkyBooker.png" alt="SkyBooker Logo">
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <i class="fas fa-plane"></i> Flights
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="hotels.html">
+                        <i class="fas fa-hotel"></i> Hotels
+                    </a>
+                </li>
+                <li>
+                    <a href="car-rental.html">
+                        <i class="fas fa-car"></i> Car Rental
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="#" class="help-link"><i class="fas fa-question-circle"></i> Help</a>
+            <a href="#" class="favorites-link"><i class="fas fa-heart"></i> Favorites</a>
+            <button class="login-button"><i class="fas fa-user-circle"></i> Log In</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="hero-section">
+            <h1>Find your ideal hotel.</h1>
+            <div class="search-box">
+                <div class="search-form">
+                    <div class="input-group">
+                        <label for="destination">Destination</label>
+                        <input type="text" id="destination" placeholder="City, hotel, landmark or airport...">
+                    </div>
+                    <div class="input-group">
+                        <label for="check-in">Check-in</label>
+                        <input type="date" id="check-in">
+                    </div>
+                    <div class="input-group">
+                        <label for="check-out">Check-out</label>
+                        <input type="date" id="check-out">
+                    </div>
+                    <div class="input-group">
+                        <label for="guests">Guests and rooms</label>
+                        <input type="text" id="guests" value="1 adult, 1 room">
+                    </div>
+                    <button class="search-button">Search</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="country-selector">
+                <i class="fas fa-globe"></i> Made in Kazakhstan
+            </div>
+            <div class="footer-links">
+                <div class="column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Privacy Settings</a></li>
+                        <li><a href="#">Log In</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h4>Cookie Policy</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Our Contacts</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h4>More</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">For Partners</a></li>
+                        <li><a href="#">Journeys</a></li>
+                        <li><a href="#">International Sites</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Compare prices and book cheap flights with SkyBooker. © SkyBooker Ltd 2006–2025</p>
+        </div>
+    </footer>
+
+</body>
+</html>
